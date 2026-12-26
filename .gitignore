@@ -1,0 +1,26 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Sensitive credentials
+.env
+.env.*
+!.env.example
+
+# Jupyter Notebook cache
+.ipynb_checkpoints/
+
+# Testing cache
+.pytest_cache/
+
+# Logs
+*.log
+
+# AI model weights
+*.pt
+*.pth
+*.safetensors
